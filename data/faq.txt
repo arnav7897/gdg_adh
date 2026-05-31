@@ -1,0 +1,8 @@
+Q: How do I report an issue?
+A: Use the voice assistant or maintenance portal.
+
+Q: How long does maintenance take?
+A: Usually within 24-48 hours.
+
+Q: Can I track my ticket?
+A: Yes using the ticket ID.

@@ -1,0 +1,7 @@
+-r requirements.txt
+langchain-community==0.3.12
+langchain-huggingface==0.1.2
+faiss-cpu==1.8.0.post1
+sentence-transformers==3.3.1
+transformers==4.45.2
+huggingface-hub==0.26.2

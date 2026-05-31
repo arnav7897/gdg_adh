@@ -1,0 +1,65 @@
+# ------------------------------
+# OS / Editor
+# ------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ------------------------------
+# Environment files (root + apps)
+# ------------------------------
+.env
+.env.*
+!.env.example
+
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+frontend/.env
+frontend/.env.*
+!frontend/.env.local.example
+
+# ------------------------------
+# Python / Backend
+# ------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+
+# ------------------------------
+# Node / Frontend
+# ------------------------------
+node_modules/
+frontend/node_modules/
+
+.next/
+frontend/.next/
+out/
+frontend/out/
+
+# ------------------------------
+# Runtime data / artifacts
+# ------------------------------
+*.db
+*.sqlite3
+
+database/*.db
+backend/database/*.db
+
+vector_store/
+backend/vector_store/
+
+coverage/
+dist/
+build/

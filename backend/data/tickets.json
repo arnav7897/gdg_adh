@@ -1,0 +1,22 @@
+[
+  {
+    "id": "MT-101",
+    "tenant": "John Smith",
+    "issue": "AC not working",
+    "status": "Assigned",
+    "technician": "Michael",
+    "eta": "Tomorrow 10 AM",
+    "priority": "Normal",
+    "created_at": "2026-05-30T09:00:00+00:00"
+  },
+  {
+    "id": "MT-102",
+    "tenant": "Sarah Lee",
+    "issue": "Water leakage",
+    "status": "In Progress",
+    "technician": "Robert",
+    "eta": "Today 4 PM",
+    "priority": "High",
+    "created_at": "2026-05-30T10:30:00+00:00"
+  }
+]
